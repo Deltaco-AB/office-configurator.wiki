@@ -1,1 +1,0 @@
-![footer](https://www.deltaco.se/PublishingImages/Varum%C3%A4rken/Deltaco/Deltaco_Nordic_brand_Logo.jpg)
